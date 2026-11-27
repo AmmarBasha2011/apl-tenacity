@@ -1,0 +1,28 @@
+{
+  "name": "tenacity",
+  "version": "1.0.0",
+  "title": "مكتبة tenacity للغة APL",
+  "description": "كلمات عربية للغة APL تلف tenacity, tenacity.after, tenacity.asyncio, tenacity.asyncio.retry, tenacity.before, tenacity.before_sleep, tenacity.nap, tenacity.retry, tenacity.stop, tenacity.tornadoweb, tenacity.wait.",
+  "entry": "tenacity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tenacity",
+    "tenacity.after",
+    "tenacity.asyncio",
+    "tenacity.asyncio.retry",
+    "tenacity.before",
+    "tenacity.before_sleep",
+    "tenacity.nap",
+    "tenacity.retry",
+    "tenacity.stop",
+    "tenacity.tornadoweb",
+    "tenacity.wait"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tenacity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tenacity"
+}
