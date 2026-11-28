@@ -1,6 +1,6 @@
 # مكتبة tenacity للغة APL
 
-كلمات عربية للغة APL تلف tenacity, tenacity.after, tenacity.asyncio, tenacity.asyncio.retry, tenacity.before, tenacity.before_sleep, tenacity.nap, tenacity.retry, tenacity.stop, tenacity.tornadoweb, tenacity.wait.
+كلمات عربية للغة APL تلف tenacity.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها tenacity، tenacity.after، tenacity.asyncio، tenacity.asyncio.retry، tenacity.before، tenacity.before_sleep، tenacity.nap، tenacity.retry، tenacity.stop، tenacity.tornadoweb، tenacity.wait، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها tenacity، فلازم تكون متسطبة:
 
 ```
-pip install tenacity tenacity.after tenacity.asyncio tenacity.asyncio.retry tenacity.before tenacity.before_sleep tenacity.nap tenacity.retry tenacity.stop tenacity.tornadoweb tenacity.wait
+pip install tenacity
 ```
 
 ## الكلمات اللي بتضيفها
@@ -108,4 +108,4 @@ pip install tenacity tenacity.after tenacity.asyncio tenacity.asyncio.retry tena
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي tenacity، tenacity.after، tenacity.asyncio، tenacity.asyncio.retry، tenacity.before، tenacity.before_sleep، tenacity.nap، tenacity.retry، tenacity.stop، tenacity.tornadoweb، tenacity.wait، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي tenacity، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
