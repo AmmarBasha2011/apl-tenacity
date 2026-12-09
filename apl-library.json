@@ -1,18 +1,19 @@
 {
-  "name": "tenacity",
-  "version": "1.0.0",
-  "title": "مكتبة tenacity للغة APL",
-  "description": "كلمات عربية للغة APL تلف tenacity.",
-  "entry": "tenacity_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tenacity"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tenacity"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tenacity"
+ "name": "tenacity",
+ "version": "1.0.0",
+ "title": "مكتبة tenacity للغة APL",
+ "description": "كلمات عربية للغة APL تلف tenacity.",
+ "entry": "tenacity_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tenacity"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tenacity"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tenacity",
+ "package": "tenacity"
 }
